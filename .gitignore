@@ -1,0 +1,44 @@
+# Dependency directories
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/tsconfig.tsbuildinfo
+
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+ENV/
+backend/__pycache__/
+backend/.venv/
+backend/venv/
+backend/env/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+backend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Logs and databases
+*.log
+run-logs/
+data/uploads/*
+!data/uploads/.gitkeep
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+
+# OS generated files
+.DS_Store
+Thumbs.db
